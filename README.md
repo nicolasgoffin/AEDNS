@@ -3,4 +3,4 @@
 # AEDNS
 
 > The amnesiac encrypted DNS server that secure your browsing.
-In development (c) 2026 Adeyemi Oyo - Nicolas Goffin
+In development (c) 2026 Nicolas Goffin
